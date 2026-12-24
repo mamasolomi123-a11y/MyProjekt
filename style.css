@@ -5,7 +5,9 @@ h1{
     color: aqua;
 }
 button{
-    background-color: rgba(37, 173, 19, 0.705);
+
+    background-color: purple;
     color: white;
-    font-size: 25px;
+    font-size: 20px;
+
 }
